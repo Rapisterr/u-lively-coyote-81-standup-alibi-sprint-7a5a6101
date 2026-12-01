@@ -1,0 +1,1 @@
+Write a single sentence: the funniest excuse you can invent for missing the morning standup meeting. The program writes the text to /output/entry.txt. The text must be UTF-8, 1 to 180 characters, not only white space.
